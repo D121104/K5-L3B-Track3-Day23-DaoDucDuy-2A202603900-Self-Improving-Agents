@@ -5,7 +5,7 @@
 | Mục | Ghi nhận |
 |---|---|
 | Mode và model thực dùng | _(điền)_ |
-| Lý do chọn ngưỡng trước val | _(điền)_ |
+| Lý do chọn ngưỡng trước val | Chọn tăng ròng ít nhất 4/40 cặp (+10 điểm phần trăm) để không phát hành chỉ vì một vài ca đổi kết quả. Cho phép tối đa 2 hồi quy thường và không chấp nhận hồi quy protected hay lỗi critical. Trần tăng token 20% giữ chi phí trong giới hạn. Báo p và CI 90% để thấy độ bất định, nhưng quyết định theo các ngưỡng thực dụng đã khóa, không bắt buộc p ≤ 0,10. Registry yêu cầu smoke 3/3. |
 | Có dùng ứng viên mẫu hoặc sửa tay không | _(điền)_ |
 
 ## Bảng từ bằng chứng
