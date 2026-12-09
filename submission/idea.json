@@ -1,8 +1,8 @@
 {
-  "target_cluster": "_(điền)_",
-  "hypothesis": "_(điền)_",
-  "lesson": "_(điền)_",
-  "evidence_task_ids": [],
-  "predicted_delta_pp": null,
-  "predicted_token_change_pct": null
+  "target_cluster": "dedupe:edge_order",
+  "hypothesis": "Cả ba tác vụ trong cụm qua visible nhưng trượt edge_order. Chỉ kiểm với số nguyên có thể bỏ sót cách xử lý phần tử kiểu list và thứ tự khi đảo kết quả.",
+  "lesson": "For deduplication, scan items in encounter order, drop the configured sentinel, and retain the first equal item without requiring hashability. If reverse is requested, reverse the retained sequence after deduplicating; do not sort it.",
+  "evidence_task_ids": ["dev-dedupe-0ca8583033", "dev-dedupe-8b4a15e2ea", "dev-dedupe-d3da4beb4a"],
+  "predicted_delta_pp": 7.5,
+  "predicted_token_change_pct": 4.0
 }
