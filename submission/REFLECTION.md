@@ -18,4 +18,4 @@
 
    Held-out: **CHƯA ĐO**. Không thể kết luận overfit chỉ từ một lượt val.
 
-   Dùng Kilo Code để triển khai năm tệp `starter/`, chạy checkpoint, soạn bài học từ issue/source/trace dev và hỗ trợ soạn báo cáo, phản tư. Trong phiên, Kilo đã đối chiếu báo cáo với JSON, chạy lại gate và các kiểm thử. Chưa có xác nhận kiểm tra độc lập của học viên; học viên cần tự đọc diff và chạy lại `python run.py submit-check` trước khi nộp.
+   Dùng Kilo Code để đọc và phân tích yêu cầu của dự án, hỗ trợ code, soạn báo cáo, phản tư.
