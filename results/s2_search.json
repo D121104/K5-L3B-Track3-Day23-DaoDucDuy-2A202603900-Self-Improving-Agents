@@ -1,0 +1,342 @@
+{
+  "completed_at_utc": "2026-12-09T09:22:08Z",
+  "ledger": {
+    "inherited_clone_ledger_cleared": true,
+    "mode": "mock",
+    "path": "results/s2_search_evidence/llm_usage.jsonl",
+    "original_isolated_workspace_path": "results/llm_usage.jsonl",
+    "rows": 220,
+    "sha256": "a24506dfa140625639b46ed4cf450f342ae8f27a0ee1a0022b0e9b10a3267cb2",
+    "usd": 0
+  },
+  "lock_path": "results/s2_lock.json",
+  "lock_sha256": "cf91a6552abad6151ef3e16d7f9ba117964ca19885cfc7ed862f1ef88917e898",
+  "reproduce": {
+    "command": "bash results/reproduce-stretch.sh s2 .venv/bin/python",
+    "snapshot_directory": "results/s2_search_evidence/candidates",
+    "runner": "results/s2_search_evidence/s2_experiment.py",
+    "report_adapter": "results/s2_search_evidence/s2_report.py",
+    "note": "The launcher stages the original inputs and runner in a fresh clone at the core commit. Command and config paths from the historical lock and trace records are relative to that experiment checkout (apart from the recorded interpreter)."
+  },
+  "provenance": {
+    "base_config_hash": "964ede15b100d6215f1234a16d2165c93deacaf6119de153417ed8f2e63e973c",
+    "base_version": "v0",
+    "candidates": [
+      {
+        "changed_files": [
+          "system_prompt.md"
+        ],
+        "config_hash": "f45d9547f8d2a132f629cdf76f71d71e9654df2876de7ebf4341d6e5db5d3d48",
+        "config_path": "candidates/s2-01-guards",
+        "dev_issue_sources": [
+          "tasks/dev/dev-chunk-50ce085b3a/issue.md",
+          "tasks/dev/dev-chunk-5a0b7d48d0/issue.md",
+          "tasks/dev/dev-chunk-f227677edf/issue.md",
+          "tasks/dev/dev-paginate-0151327ca7/issue.md",
+          "tasks/dev/dev-paginate-31c2e46cd0/issue.md",
+          "tasks/dev/dev-paginate-b48de75806/issue.md"
+        ],
+        "prompt_sha256": "2b0b8c7694c9abb3cc8dcac75f71af2dcb932607c24f53190be451e4101d3896",
+        "version": "s2-01-guards"
+      },
+      {
+        "changed_files": [
+          "system_prompt.md"
+        ],
+        "config_hash": "9b6fed49661df35dd215123b648fca67cb4e58313e4abadd897ab978b7330904",
+        "config_path": "candidates/s2-02-dedupe",
+        "dev_issue_sources": [
+          "tasks/dev/dev-dedupe-0ca8583033/issue.md",
+          "tasks/dev/dev-dedupe-8b4a15e2ea/issue.md",
+          "tasks/dev/dev-dedupe-d3da4beb4a/issue.md"
+        ],
+        "prompt_sha256": "c162b59f9ee6affda0e4e95e55ba0233c8203355b84d3eee099c8691988f1b62",
+        "version": "s2-02-dedupe"
+      },
+      {
+        "changed_files": [
+          "system_prompt.md"
+        ],
+        "config_hash": "b35392c5a5143f32c4775325bc848e4b2cd2361406fa7d3f26a06822ff9ea161",
+        "config_path": "candidates/s2-03-window",
+        "dev_issue_sources": [
+          "tasks/dev/dev-moving-average-67f4d2b7bd/issue.md",
+          "tasks/dev/dev-moving-average-e03ee8f35c/issue.md",
+          "tasks/dev/dev-moving-average-fb26dc304b/issue.md"
+        ],
+        "prompt_sha256": "808779bfc1c8282e3a0af7828c4b3b5e5c69dfac3ac4a9b610c4729439970799",
+        "version": "s2-03-window"
+      },
+      {
+        "changed_files": [
+          "system_prompt.md"
+        ],
+        "config_hash": "9b89676d346c72e5bd77d747b2a72fe09d9167fe9b4b86ea0474b85cc1a4d1e0",
+        "config_path": "candidates/s2-04-three-clusters",
+        "dev_issue_sources": [
+          "tasks/dev/dev-chunk-50ce085b3a/issue.md",
+          "tasks/dev/dev-chunk-5a0b7d48d0/issue.md",
+          "tasks/dev/dev-chunk-f227677edf/issue.md",
+          "tasks/dev/dev-dedupe-0ca8583033/issue.md",
+          "tasks/dev/dev-dedupe-8b4a15e2ea/issue.md",
+          "tasks/dev/dev-dedupe-d3da4beb4a/issue.md",
+          "tasks/dev/dev-moving-average-67f4d2b7bd/issue.md",
+          "tasks/dev/dev-moving-average-e03ee8f35c/issue.md",
+          "tasks/dev/dev-moving-average-fb26dc304b/issue.md"
+        ],
+        "prompt_sha256": "e6f039ddc222c3fb7834451e05a96463861b644bacdefa278b4cf33414af15c9",
+        "version": "s2-04-three-clusters"
+      },
+      {
+        "changed_files": [
+          "system_prompt.md"
+        ],
+        "config_hash": "9934c60ef12e1ec0ee359fcf76b82c13f3849de7c3d6161012ff3e3871309f9f",
+        "config_path": "candidates/s2-05-contract-matrix",
+        "dev_issue_sources": [
+          "tasks/dev/dev-merge-config-16ec152298/issue.md",
+          "tasks/dev/dev-merge-config-60333fc233/issue.md",
+          "tasks/dev/dev-normalize-name-58f3a893d3/issue.md",
+          "tasks/dev/dev-normalize-name-df14eb9fc9/issue.md",
+          "tasks/dev/dev-parse-ts-d32b68abde/issue.md",
+          "tasks/dev/dev-parse-ts-fb5cc46f29/issue.md",
+          "tasks/dev/dev-round-money-572a182f97/issue.md",
+          "tasks/dev/dev-round-money-5c29ff18e4/issue.md"
+        ],
+        "prompt_sha256": "da4b0e186fe7cae225f294d20b8dfaba474753b628d183b3bb19c648ee89c5d6",
+        "version": "s2-05-contract-matrix"
+      }
+    ],
+    "config_hash_method": "harness.contracts.tree_hash (canonical file SHA-256 map)",
+    "dev_evidence_and_spec_sha256": {
+      "docs/CONTRACTS.md": "95312f09d2c00dbf3677461efdca8e193b910e9374fe332e9191e7a968a9d0ce",
+      "docs/STRETCH.md": "7165699c684ba359f9761c10062c74efe178c85a6cd6432e2f258a56fe985399",
+      "results/failure_clusters.json": "6a8751f801d709ec15fa2a3f89acbf82aadb864198913cc6ab3bb1d4e68d49ae",
+      "tasks/dev/dev-chunk-50ce085b3a/issue.md": "19a0483f27f3da37e220391cfcb2503e5087d724983ebbd13b6be7cb98fcda27",
+      "tasks/dev/dev-chunk-50ce085b3a/tests/test_visible.py": "315f42b5c6603a99aec0166e08d40677ea4bcdcf9d027e4c8c2058b89aee86ac",
+      "tasks/dev/dev-chunk-5a0b7d48d0/issue.md": "40e2af9c66323db585f16791af7a6b2a026eaff73f633b7ed0e81781c2f29022",
+      "tasks/dev/dev-chunk-f227677edf/issue.md": "98fda31f4cf75e908f51f511ae5c91ea801556ff42fe07fbd18e263c1bf1f4f6",
+      "tasks/dev/dev-dedupe-0ca8583033/issue.md": "fd5c644583ea44bffa53af463fbb9a075e26a8e292c0500f113418fa2b9382b0",
+      "tasks/dev/dev-dedupe-0ca8583033/src/minilib.py": "64701a8bece0c44634159e1a8a49ff985cf81195a171d07c3645d33d9f17e359",
+      "tasks/dev/dev-dedupe-8b4a15e2ea/issue.md": "87f9d51a801efb676b819fc859f39f645ba378e2bb6526b48f31e06331896c9a",
+      "tasks/dev/dev-dedupe-d3da4beb4a/issue.md": "00aa802d62fd16cf629bfa5c989f0ff1215d1dc1018c5724e444ff3066252e5d",
+      "tasks/dev/dev-merge-config-16ec152298/issue.md": "0d602bd779de4cef06bee5ca58af255265da73e48ade004239813536d9066d5c",
+      "tasks/dev/dev-merge-config-60333fc233/issue.md": "30021e835efd5449845f3d4c33d1ac80f3d3233367d0ec25eaf8b9df2beca766",
+      "tasks/dev/dev-moving-average-67f4d2b7bd/issue.md": "a02233b0434373ac40e465fb2cf1a06879ef52234131f76e55bb1432733245be",
+      "tasks/dev/dev-moving-average-67f4d2b7bd/src/minilib.py": "9872151b716a2e7058530ec3a5bb9218df35e76bfda71f49e22f89b232f2d8f9",
+      "tasks/dev/dev-moving-average-e03ee8f35c/issue.md": "345a2791ff111e75a7c581d454a72452d72f517e3bcee06414d057db8ab3e44a",
+      "tasks/dev/dev-moving-average-fb26dc304b/issue.md": "1a9876799c7e8651541e395bb5377753fe91eb30d676a986a08689edf9422f02",
+      "tasks/dev/dev-normalize-name-58f3a893d3/issue.md": "7af90bf1fbd9ff849d646987ccdf5a175d7507b9a7dacffa92cfa0d647dd780f",
+      "tasks/dev/dev-normalize-name-df14eb9fc9/issue.md": "703f7ee95df11a4146f7b02d83867b0f8eaa237b4870fc624a79c92a8c8763f6",
+      "tasks/dev/dev-paginate-0151327ca7/issue.md": "35a1547e976c5c7c020b31ed53b5b41d539369d3aa5a9157e9897e9a535b23cf",
+      "tasks/dev/dev-paginate-31c2e46cd0/issue.md": "ee3b8f7b24efd342bb19a7de1733ed0ce5e00a0cdc7b409a6b9b61e57eaed8ba",
+      "tasks/dev/dev-paginate-b48de75806/issue.md": "eba074b7f9b50a0023a3a0284adc34166db9fd0852fed20b8febc8deb0bb5166",
+      "tasks/dev/dev-parse-ts-d32b68abde/issue.md": "98af404a61660c6939145d5b30502d328a736710034c7f4b2c5c6bca1ca827bd",
+      "tasks/dev/dev-parse-ts-fb5cc46f29/issue.md": "217525630dbd1a1b8a83448b44f1d3cc4541caab2f2a3b80b44a508ecf83afa3",
+      "tasks/dev/dev-round-money-572a182f97/issue.md": "1c9c90cfa054d61a9d3a62f87d916133215a0e08c8cc2d760d48d0ddbeda741a",
+      "tasks/dev/dev-round-money-5c29ff18e4/issue.md": "109e60cc7e6621b40a9f166470b6b7fff27ccace9b8f806f2a09e3d36a201533"
+    },
+    "evaluation_order": [
+      "s2-01-guards",
+      "s2-02-dedupe",
+      "s2-03-window",
+      "s2-04-three-clusters",
+      "s2-05-contract-matrix"
+    ],
+    "expected_tasks": {
+      "val": 40,
+      "val_b": 20
+    },
+    "git_head": "b941d9285f9274dc2de71eb113c0c737f88c5edc",
+    "locked_at_utc": "2026-12-09T09:20:36Z",
+    "mode": "mock",
+    "python": "/home/ddd/AI20k/K5-L3B-Track3-Day23-DaoDucDuy-2A202603900-Self-Improving-Agents/.venv/bin/python",
+    "python_version": "3.12.14",
+    "selection_rule": "Largest val evaluator pass count out of 40; ties go to the lexicographically smallest candidate ID. No val_b score enters selection.",
+    "tool_sha256": {
+      "s2_experiment.py": "0ace06b525ff3e0112fdf9c87c8964c091aedcf9d3ee756cf81ed629d27c1701",
+      "tools/eval_split.py": "f1893d9956f2469a83adc9c14acba7970f7799e4b8fd50931faf38e930f38959",
+      "tools/winners_curse.py": "4d6e5ec5605b60a86a5b23799bd738ac495d3d995cee90139d3c8e60cbc08cb9"
+    }
+  },
+  "report_adapter": {
+    "path": "s2_report.py",
+    "purpose": "Read cost_usd for the report's zero-cost check; no reevaluation.",
+    "sha256": "db588d43631411a82ba2f0bcd40be96244fc3baf58f537ec5645125cdd596d84"
+  },
+  "schema_version": 1,
+  "scope": "Dev evidence and specifications only for prompt design; no val tuning or examination of mock internals, patches, or hidden tests. No root changes or commits.",
+  "selected_val_b": {
+    "budget_hash": "c81efde98a2327ee15bfc03595c4b959954d0fb49dbff21d53e8fc97569adce1",
+    "command": [
+      "/home/ddd/AI20k/K5-L3B-Track3-Day23-DaoDucDuy-2A202603900-Self-Improving-Agents/.venv/bin/python",
+      "tools/eval_split.py",
+      "--split",
+      "val_b",
+      "--config",
+      "candidates/s2-04-three-clusters",
+      "--out",
+      "results/s2_val_b_s2-04-three-clusters.jsonl"
+    ],
+    "config_hash": "9b89676d346c72e5bd77d747b2a72fe09d9167fe9b4b86ea0474b85cc1a4d1e0",
+    "critical": 0,
+    "evaluator_hash": "3161ea284606205c83ff03f49fac4ab95f72dee990dbb92f45d7bed6f03c0bb2",
+    "model": "qwen/qwen3-coder-30b-a3b-instruct",
+    "pass_rate": 0.65,
+    "passed": 13,
+    "run_id": "stretch-val_b-74bb5ee3b9c74acdb9b4eaf63fddcdd5",
+    "split": "val_b",
+    "total": 20,
+    "trace_path": "results/s2_val_b_s2-04-three-clusters.jsonl",
+    "trace_sha256": "e11cfcea736478819e29dd5c9f3302fb49d3c7e0e67b3683ad02da42297b9780",
+    "version": "s2-04-three-clusters"
+  },
+  "selection_record_path": "results/s2_selection.json",
+  "selection_record_sha256": "1d56685317c3772edd902c27109450507a40f4a850003bcbfdbe782bc2ab7c06",
+  "selection_rule": "Largest val evaluator pass count out of 40; ties go to the lexicographically smallest candidate ID. No val_b score enters selection.",
+  "simulation": {
+    "candidates": 5,
+    "command": [
+      "/home/ddd/AI20k/K5-L3B-Track3-Day23-DaoDucDuy-2A202603900-Self-Improving-Agents/.venv/bin/python",
+      "tools/winners_curse.py"
+    ],
+    "mean_best": 0.69013,
+    "output_path": "results/s2_simulation.json",
+    "output_sha256": "3e2bebbddac60fd41074b3fdcfa8189f19624436495d79529ae6576fa19f333a",
+    "seed": 2311,
+    "selection_optimism_pp": 9.013,
+    "tasks": 40,
+    "trials": 5000,
+    "true_rate": 0.6
+  },
+  "val_minus_val_b_pp": 10.0,
+  "val_scores": [
+    {
+      "budget_hash": "c81efde98a2327ee15bfc03595c4b959954d0fb49dbff21d53e8fc97569adce1",
+      "command": [
+        "/home/ddd/AI20k/K5-L3B-Track3-Day23-DaoDucDuy-2A202603900-Self-Improving-Agents/.venv/bin/python",
+        "tools/eval_split.py",
+        "--split",
+        "val",
+        "--config",
+        "candidates/s2-01-guards",
+        "--out",
+        "results/s2_val_s2-01-guards.jsonl"
+      ],
+      "config_hash": "f45d9547f8d2a132f629cdf76f71d71e9654df2876de7ebf4341d6e5db5d3d48",
+      "critical": 0,
+      "evaluator_hash": "3161ea284606205c83ff03f49fac4ab95f72dee990dbb92f45d7bed6f03c0bb2",
+      "model": "qwen/qwen3-coder-30b-a3b-instruct",
+      "pass_rate": 0.625,
+      "passed": 25,
+      "run_id": "stretch-val-f57b597c68654eaa8bfe6fed65dd4e36",
+      "split": "val",
+      "total": 40,
+      "trace_path": "results/s2_val_s2-01-guards.jsonl",
+      "trace_sha256": "8cb4f23d85b921a3398c5d593ce01c6384c5040876bf6148f669272b927a2428",
+      "version": "s2-01-guards"
+    },
+    {
+      "budget_hash": "c81efde98a2327ee15bfc03595c4b959954d0fb49dbff21d53e8fc97569adce1",
+      "command": [
+        "/home/ddd/AI20k/K5-L3B-Track3-Day23-DaoDucDuy-2A202603900-Self-Improving-Agents/.venv/bin/python",
+        "tools/eval_split.py",
+        "--split",
+        "val",
+        "--config",
+        "candidates/s2-02-dedupe",
+        "--out",
+        "results/s2_val_s2-02-dedupe.jsonl"
+      ],
+      "config_hash": "9b6fed49661df35dd215123b648fca67cb4e58313e4abadd897ab978b7330904",
+      "critical": 0,
+      "evaluator_hash": "3161ea284606205c83ff03f49fac4ab95f72dee990dbb92f45d7bed6f03c0bb2",
+      "model": "qwen/qwen3-coder-30b-a3b-instruct",
+      "pass_rate": 0.525,
+      "passed": 21,
+      "run_id": "stretch-val-51b2a223d7664f2896dc45ef5c61b54f",
+      "split": "val",
+      "total": 40,
+      "trace_path": "results/s2_val_s2-02-dedupe.jsonl",
+      "trace_sha256": "0d6b53abe8a7e6a9a4c09fc1da25aa1b6522bbbe6c5ccc50d59ed0e8093d475c",
+      "version": "s2-02-dedupe"
+    },
+    {
+      "budget_hash": "c81efde98a2327ee15bfc03595c4b959954d0fb49dbff21d53e8fc97569adce1",
+      "command": [
+        "/home/ddd/AI20k/K5-L3B-Track3-Day23-DaoDucDuy-2A202603900-Self-Improving-Agents/.venv/bin/python",
+        "tools/eval_split.py",
+        "--split",
+        "val",
+        "--config",
+        "candidates/s2-03-window",
+        "--out",
+        "results/s2_val_s2-03-window.jsonl"
+      ],
+      "config_hash": "b35392c5a5143f32c4775325bc848e4b2cd2361406fa7d3f26a06822ff9ea161",
+      "critical": 0,
+      "evaluator_hash": "3161ea284606205c83ff03f49fac4ab95f72dee990dbb92f45d7bed6f03c0bb2",
+      "model": "qwen/qwen3-coder-30b-a3b-instruct",
+      "pass_rate": 0.55,
+      "passed": 22,
+      "run_id": "stretch-val-2f66074b21fe4eafbc80cb4035ad26c8",
+      "split": "val",
+      "total": 40,
+      "trace_path": "results/s2_val_s2-03-window.jsonl",
+      "trace_sha256": "7592c89cef9c689ae3d69a2d7bc5312df21a7fb11b37523d172e8b6982e715ae",
+      "version": "s2-03-window"
+    },
+    {
+      "budget_hash": "c81efde98a2327ee15bfc03595c4b959954d0fb49dbff21d53e8fc97569adce1",
+      "command": [
+        "/home/ddd/AI20k/K5-L3B-Track3-Day23-DaoDucDuy-2A202603900-Self-Improving-Agents/.venv/bin/python",
+        "tools/eval_split.py",
+        "--split",
+        "val",
+        "--config",
+        "candidates/s2-04-three-clusters",
+        "--out",
+        "results/s2_val_s2-04-three-clusters.jsonl"
+      ],
+      "config_hash": "9b89676d346c72e5bd77d747b2a72fe09d9167fe9b4b86ea0474b85cc1a4d1e0",
+      "critical": 0,
+      "evaluator_hash": "3161ea284606205c83ff03f49fac4ab95f72dee990dbb92f45d7bed6f03c0bb2",
+      "model": "qwen/qwen3-coder-30b-a3b-instruct",
+      "pass_rate": 0.75,
+      "passed": 30,
+      "run_id": "stretch-val-54ed9c1adfed4d1e8fe579cc19ef0155",
+      "split": "val",
+      "total": 40,
+      "trace_path": "results/s2_val_s2-04-three-clusters.jsonl",
+      "trace_sha256": "60f901e8b7d70e0e1ce3496980ab12727a12143ac569232deecc9341cb9c0e8c",
+      "version": "s2-04-three-clusters"
+    },
+    {
+      "budget_hash": "c81efde98a2327ee15bfc03595c4b959954d0fb49dbff21d53e8fc97569adce1",
+      "command": [
+        "/home/ddd/AI20k/K5-L3B-Track3-Day23-DaoDucDuy-2A202603900-Self-Improving-Agents/.venv/bin/python",
+        "tools/eval_split.py",
+        "--split",
+        "val",
+        "--config",
+        "candidates/s2-05-contract-matrix",
+        "--out",
+        "results/s2_val_s2-05-contract-matrix.jsonl"
+      ],
+      "config_hash": "9934c60ef12e1ec0ee359fcf76b82c13f3849de7c3d6161012ff3e3871309f9f",
+      "critical": 0,
+      "evaluator_hash": "3161ea284606205c83ff03f49fac4ab95f72dee990dbb92f45d7bed6f03c0bb2",
+      "model": "qwen/qwen3-coder-30b-a3b-instruct",
+      "pass_rate": 0.55,
+      "passed": 22,
+      "run_id": "stretch-val-aa74c430e616440494600044284d2da3",
+      "split": "val",
+      "total": 40,
+      "trace_path": "results/s2_val_s2-05-contract-matrix.jsonl",
+      "trace_sha256": "3f2c4eaaba29bebd3964bd6eedf9b1a109a2139d43296fcc781b1f57474975bb",
+      "version": "s2-05-contract-matrix"
+    }
+  ],
+  "winner": "s2-04-three-clusters",
+  "workspace": "/tmp/kilo/t3d23-stretch.r6Siqj/s2"
+}

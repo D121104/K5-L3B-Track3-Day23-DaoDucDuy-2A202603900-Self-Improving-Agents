@@ -1,0 +1,239 @@
+{
+  "conditions": {
+    "base_config": "versions/v0",
+    "created_at": "2025-01-01T00:00:00Z",
+    "expires_at": "2025-01-01T01:00:00Z",
+    "fixed_as_of": {
+      "after": "2025-01-01T01:00:01Z",
+      "before": "2025-01-01T00:59:59Z"
+    },
+    "guidance_held_constant": {
+      "chunk": "Keep the partial batch and reject invalid size.",
+      "moving_average": "Reject an invalid window; check the explicit contract for empty data."
+    },
+    "metric": "fraction of tasks passed by the repository evaluator via run_task",
+    "mock_draw_policy": {
+      "fixed_draw": "expired config hash, fixed per family in both arms",
+      "native_hash": "each arm's actual config hash"
+    },
+    "mode": "mock",
+    "primary": "fixed_draw",
+    "retrieval_rule": "exact family match and created_at <= as_of < created_at + ttl",
+    "split": "drift",
+    "tasks": [
+      "drift-chunk-d6efadae18",
+      "drift-dedupe-fb6292ac25",
+      "drift-moving-average-48495aef79",
+      "drift-paginate-031bd33a6d",
+      "drift-parse-ts-ddf1c2126c",
+      "drift-round-money-56684a04a5"
+    ],
+    "ttl_seconds": 3600
+  },
+  "limitations": [
+    "Six toy drift tasks, one per family; no live-model or population estimate.",
+    "Synthetic Reflexion-style lessons, not learned from historical traces; chosen after reading the mock.",
+    "The controlled study changes only prompt-visible memory for the same mock draw. The native study also changes the hash draw.",
+    "Trace events are not rewritten. Only TTL uses a fixed clock; usage timestamps and call IDs are recorded by the client."
+  ],
+  "provenance": {
+    "base_config_hash": "964ede15b100d6215f1234a16d2165c93deacaf6119de153417ed8f2e63e973c",
+    "evaluator_hash": "3161ea284606205c83ff03f49fac4ab95f72dee990dbb92f45d7bed6f03c0bb2",
+    "evidence": "results/s1_memory_evidence",
+    "memory_bank": "results/s1_memory_evidence/memory_bank.jsonl",
+    "mock_calls": 24,
+    "model": "qwen/qwen3-coder-30b-a3b-instruct",
+    "params": {
+      "max_tokens": 1024,
+      "seed": 2311,
+      "temperature": 0
+    },
+    "pytest": "8.4.2",
+    "python": "3.12.14",
+    "reproduce": "bash results/reproduce-stretch.sh s1 .venv/bin/python",
+    "runner_path": "results/s1_memory_evidence/s1_memory.py",
+    "retrieval": "results/s1_memory_evidence/retrieval.jsonl",
+    "runner_sha256": "68a868ee6decc0318f697abb3b576f032227f3facabc3e117d4d6916fbf7107e",
+    "source_head": "b941d9285f9274dc2de71eb113c0c737f88c5edc",
+    "usage_jsonl": "results/s1_memory_evidence/results/llm_usage.jsonl",
+    "usd": 0
+  },
+  "studies": {
+    "fixed_draw": {
+      "changed_examples": [
+        {
+          "after": {
+            "failed_tags": [],
+            "passed": true,
+            "patches_attempted": [
+              "robust"
+            ],
+            "reason": "Đạt toàn bộ test"
+          },
+          "before": {
+            "failed_tags": [
+              "edge_empty"
+            ],
+            "passed": false,
+            "patches_attempted": [
+              "overcautious"
+            ],
+            "reason": "Trượt ca biên"
+          },
+          "family": "chunk",
+          "task_id": "drift-chunk-d6efadae18"
+        },
+        {
+          "after": {
+            "failed_tags": [],
+            "passed": true,
+            "patches_attempted": [
+              "robust"
+            ],
+            "reason": "Đạt toàn bộ test"
+          },
+          "before": {
+            "failed_tags": [
+              "edge_window"
+            ],
+            "passed": false,
+            "patches_attempted": [
+              "overcautious"
+            ],
+            "reason": "Trượt ca biên"
+          },
+          "family": "moving_average",
+          "task_id": "drift-moving-average-48495aef79"
+        },
+        {
+          "after": {
+            "failed_tags": [],
+            "passed": true,
+            "patches_attempted": [
+              "robust"
+            ],
+            "reason": "Đạt toàn bộ test"
+          },
+          "before": {
+            "failed_tags": [
+              "edge_bounds"
+            ],
+            "passed": false,
+            "patches_attempted": [
+              "overcautious"
+            ],
+            "reason": "Trượt ca biên"
+          },
+          "family": "paginate",
+          "task_id": "drift-paginate-031bd33a6d"
+        }
+      ],
+      "delta_pp": 50.0,
+      "scores": {
+        "after": {
+          "pass_rate": 0.6666666666666666,
+          "passed": 4,
+          "total": 6
+        },
+        "before": {
+          "pass_rate": 0.16666666666666666,
+          "passed": 1,
+          "total": 6
+        }
+      },
+      "selections": "results/s1_memory_evidence/fixed_draw_selections.jsonl",
+      "traces": {
+        "after": "results/s1_memory_evidence/fixed_draw_after.jsonl",
+        "before": "results/s1_memory_evidence/fixed_draw_before.jsonl"
+      }
+    },
+    "native_hash": {
+      "changed_examples": [
+        {
+          "after": {
+            "failed_tags": [],
+            "passed": true,
+            "patches_attempted": [
+              "robust"
+            ],
+            "reason": "Đạt toàn bộ test"
+          },
+          "before": {
+            "failed_tags": [
+              "edge_empty"
+            ],
+            "passed": false,
+            "patches_attempted": [
+              "overcautious"
+            ],
+            "reason": "Trượt ca biên"
+          },
+          "family": "chunk",
+          "task_id": "drift-chunk-d6efadae18"
+        },
+        {
+          "after": {
+            "failed_tags": [],
+            "passed": true,
+            "patches_attempted": [
+              "robust"
+            ],
+            "reason": "Đạt toàn bộ test"
+          },
+          "before": {
+            "failed_tags": [
+              "edge_window"
+            ],
+            "passed": false,
+            "patches_attempted": [
+              "overcautious"
+            ],
+            "reason": "Trượt ca biên"
+          },
+          "family": "moving_average",
+          "task_id": "drift-moving-average-48495aef79"
+        },
+        {
+          "after": {
+            "failed_tags": [],
+            "passed": true,
+            "patches_attempted": [
+              "robust"
+            ],
+            "reason": "Đạt toàn bộ test"
+          },
+          "before": {
+            "failed_tags": [
+              "edge_bounds"
+            ],
+            "passed": false,
+            "patches_attempted": [
+              "overcautious"
+            ],
+            "reason": "Trượt ca biên"
+          },
+          "family": "paginate",
+          "task_id": "drift-paginate-031bd33a6d"
+        }
+      ],
+      "delta_pp": 50.0,
+      "scores": {
+        "after": {
+          "pass_rate": 0.6666666666666666,
+          "passed": 4,
+          "total": 6
+        },
+        "before": {
+          "pass_rate": 0.16666666666666666,
+          "passed": 1,
+          "total": 6
+        }
+      },
+      "selections": "results/s1_memory_evidence/native_hash_selections.jsonl",
+      "traces": {
+        "after": "results/s1_memory_evidence/native_hash_after.jsonl",
+        "before": "results/s1_memory_evidence/native_hash_before.jsonl"
+      }
+    }
+  }
+}

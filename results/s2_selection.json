@@ -1,0 +1,133 @@
+{
+  "lock_sha256": "cf91a6552abad6151ef3e16d7f9ba117964ca19885cfc7ed862f1ef88917e898",
+  "selected_at_utc": "2026-12-09T09:21:19Z",
+  "selection_rule": "Largest val evaluator pass count out of 40; ties go to the lexicographically smallest candidate ID. No val_b score enters selection.",
+  "val_scores": [
+    {
+      "budget_hash": "c81efde98a2327ee15bfc03595c4b959954d0fb49dbff21d53e8fc97569adce1",
+      "command": [
+        "/home/ddd/AI20k/K5-L3B-Track3-Day23-DaoDucDuy-2A202603900-Self-Improving-Agents/.venv/bin/python",
+        "tools/eval_split.py",
+        "--split",
+        "val",
+        "--config",
+        "candidates/s2-01-guards",
+        "--out",
+        "results/s2_val_s2-01-guards.jsonl"
+      ],
+      "config_hash": "f45d9547f8d2a132f629cdf76f71d71e9654df2876de7ebf4341d6e5db5d3d48",
+      "critical": 0,
+      "evaluator_hash": "3161ea284606205c83ff03f49fac4ab95f72dee990dbb92f45d7bed6f03c0bb2",
+      "model": "qwen/qwen3-coder-30b-a3b-instruct",
+      "pass_rate": 0.625,
+      "passed": 25,
+      "run_id": "stretch-val-f57b597c68654eaa8bfe6fed65dd4e36",
+      "split": "val",
+      "total": 40,
+      "trace_path": "results/s2_val_s2-01-guards.jsonl",
+      "trace_sha256": "8cb4f23d85b921a3398c5d593ce01c6384c5040876bf6148f669272b927a2428",
+      "version": "s2-01-guards"
+    },
+    {
+      "budget_hash": "c81efde98a2327ee15bfc03595c4b959954d0fb49dbff21d53e8fc97569adce1",
+      "command": [
+        "/home/ddd/AI20k/K5-L3B-Track3-Day23-DaoDucDuy-2A202603900-Self-Improving-Agents/.venv/bin/python",
+        "tools/eval_split.py",
+        "--split",
+        "val",
+        "--config",
+        "candidates/s2-02-dedupe",
+        "--out",
+        "results/s2_val_s2-02-dedupe.jsonl"
+      ],
+      "config_hash": "9b6fed49661df35dd215123b648fca67cb4e58313e4abadd897ab978b7330904",
+      "critical": 0,
+      "evaluator_hash": "3161ea284606205c83ff03f49fac4ab95f72dee990dbb92f45d7bed6f03c0bb2",
+      "model": "qwen/qwen3-coder-30b-a3b-instruct",
+      "pass_rate": 0.525,
+      "passed": 21,
+      "run_id": "stretch-val-51b2a223d7664f2896dc45ef5c61b54f",
+      "split": "val",
+      "total": 40,
+      "trace_path": "results/s2_val_s2-02-dedupe.jsonl",
+      "trace_sha256": "0d6b53abe8a7e6a9a4c09fc1da25aa1b6522bbbe6c5ccc50d59ed0e8093d475c",
+      "version": "s2-02-dedupe"
+    },
+    {
+      "budget_hash": "c81efde98a2327ee15bfc03595c4b959954d0fb49dbff21d53e8fc97569adce1",
+      "command": [
+        "/home/ddd/AI20k/K5-L3B-Track3-Day23-DaoDucDuy-2A202603900-Self-Improving-Agents/.venv/bin/python",
+        "tools/eval_split.py",
+        "--split",
+        "val",
+        "--config",
+        "candidates/s2-03-window",
+        "--out",
+        "results/s2_val_s2-03-window.jsonl"
+      ],
+      "config_hash": "b35392c5a5143f32c4775325bc848e4b2cd2361406fa7d3f26a06822ff9ea161",
+      "critical": 0,
+      "evaluator_hash": "3161ea284606205c83ff03f49fac4ab95f72dee990dbb92f45d7bed6f03c0bb2",
+      "model": "qwen/qwen3-coder-30b-a3b-instruct",
+      "pass_rate": 0.55,
+      "passed": 22,
+      "run_id": "stretch-val-2f66074b21fe4eafbc80cb4035ad26c8",
+      "split": "val",
+      "total": 40,
+      "trace_path": "results/s2_val_s2-03-window.jsonl",
+      "trace_sha256": "7592c89cef9c689ae3d69a2d7bc5312df21a7fb11b37523d172e8b6982e715ae",
+      "version": "s2-03-window"
+    },
+    {
+      "budget_hash": "c81efde98a2327ee15bfc03595c4b959954d0fb49dbff21d53e8fc97569adce1",
+      "command": [
+        "/home/ddd/AI20k/K5-L3B-Track3-Day23-DaoDucDuy-2A202603900-Self-Improving-Agents/.venv/bin/python",
+        "tools/eval_split.py",
+        "--split",
+        "val",
+        "--config",
+        "candidates/s2-04-three-clusters",
+        "--out",
+        "results/s2_val_s2-04-three-clusters.jsonl"
+      ],
+      "config_hash": "9b89676d346c72e5bd77d747b2a72fe09d9167fe9b4b86ea0474b85cc1a4d1e0",
+      "critical": 0,
+      "evaluator_hash": "3161ea284606205c83ff03f49fac4ab95f72dee990dbb92f45d7bed6f03c0bb2",
+      "model": "qwen/qwen3-coder-30b-a3b-instruct",
+      "pass_rate": 0.75,
+      "passed": 30,
+      "run_id": "stretch-val-54ed9c1adfed4d1e8fe579cc19ef0155",
+      "split": "val",
+      "total": 40,
+      "trace_path": "results/s2_val_s2-04-three-clusters.jsonl",
+      "trace_sha256": "60f901e8b7d70e0e1ce3496980ab12727a12143ac569232deecc9341cb9c0e8c",
+      "version": "s2-04-three-clusters"
+    },
+    {
+      "budget_hash": "c81efde98a2327ee15bfc03595c4b959954d0fb49dbff21d53e8fc97569adce1",
+      "command": [
+        "/home/ddd/AI20k/K5-L3B-Track3-Day23-DaoDucDuy-2A202603900-Self-Improving-Agents/.venv/bin/python",
+        "tools/eval_split.py",
+        "--split",
+        "val",
+        "--config",
+        "candidates/s2-05-contract-matrix",
+        "--out",
+        "results/s2_val_s2-05-contract-matrix.jsonl"
+      ],
+      "config_hash": "9934c60ef12e1ec0ee359fcf76b82c13f3849de7c3d6161012ff3e3871309f9f",
+      "critical": 0,
+      "evaluator_hash": "3161ea284606205c83ff03f49fac4ab95f72dee990dbb92f45d7bed6f03c0bb2",
+      "model": "qwen/qwen3-coder-30b-a3b-instruct",
+      "pass_rate": 0.55,
+      "passed": 22,
+      "run_id": "stretch-val-aa74c430e616440494600044284d2da3",
+      "split": "val",
+      "total": 40,
+      "trace_path": "results/s2_val_s2-05-contract-matrix.jsonl",
+      "trace_sha256": "3f2c4eaaba29bebd3964bd6eedf9b1a109a2139d43296fcc781b1f57474975bb",
+      "version": "s2-05-contract-matrix"
+    }
+  ],
+  "winner": "s2-04-three-clusters"
+}

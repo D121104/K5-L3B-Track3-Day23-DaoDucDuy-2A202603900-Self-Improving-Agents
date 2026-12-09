@@ -1,0 +1,281 @@
+{
+  "config": "versions/v0",
+  "core_commit": "b941d9285f9274dc2de71eb113c0c737f88c5edc",
+  "drift": {
+    "alerted_weeks": [
+      3,
+      4
+    ],
+    "kind": "illustrative series, not measured on val",
+    "threshold": 0.85,
+    "weeks": [
+      {
+        "alert": false,
+        "rate": 0.94,
+        "week": 1
+      },
+      {
+        "alert": false,
+        "rate": 0.91,
+        "week": 2
+      },
+      {
+        "alert": true,
+        "rate": 0.84,
+        "week": 3
+      },
+      {
+        "alert": true,
+        "rate": 0.79,
+        "week": 4
+      }
+    ]
+  },
+  "limitation": "Mock is deterministic; equality does not establish stability in live mode.",
+  "pass_all_3": 0.5,
+  "pass_at_3": 0.5,
+  "per_task": {
+    "val-chunk-09ac7d7dec": [
+      false,
+      false,
+      false
+    ],
+    "val-chunk-0cb759c88b": [
+      false,
+      false,
+      false
+    ],
+    "val-chunk-3877a78313": [
+      false,
+      false,
+      false
+    ],
+    "val-chunk-89d0ae5397": [
+      false,
+      false,
+      false
+    ],
+    "val-chunk-aca6163b3d": [
+      false,
+      false,
+      false
+    ],
+    "val-dedupe-3c9820757d": [
+      false,
+      false,
+      false
+    ],
+    "val-dedupe-461eceb584": [
+      false,
+      false,
+      false
+    ],
+    "val-dedupe-74750e9483": [
+      false,
+      false,
+      false
+    ],
+    "val-dedupe-830cba7bf4": [
+      false,
+      false,
+      false
+    ],
+    "val-dedupe-fb3e7980ec": [
+      false,
+      false,
+      false
+    ],
+    "val-merge-config-42f448b180": [
+      true,
+      true,
+      true
+    ],
+    "val-merge-config-47b56aaf6e": [
+      true,
+      true,
+      true
+    ],
+    "val-merge-config-49cb7a0c98": [
+      true,
+      true,
+      true
+    ],
+    "val-merge-config-70676c0963": [
+      true,
+      true,
+      true
+    ],
+    "val-merge-config-ab1d9cd77f": [
+      false,
+      false,
+      false
+    ],
+    "val-moving-average-238dbf7b4a": [
+      false,
+      false,
+      false
+    ],
+    "val-moving-average-5a4990d9b5": [
+      false,
+      false,
+      false
+    ],
+    "val-moving-average-653ea5ae1b": [
+      false,
+      false,
+      false
+    ],
+    "val-moving-average-6936d479a1": [
+      false,
+      false,
+      false
+    ],
+    "val-moving-average-9d10f19117": [
+      false,
+      false,
+      false
+    ],
+    "val-normalize-name-3840694b19": [
+      true,
+      true,
+      true
+    ],
+    "val-normalize-name-95239f00a4": [
+      true,
+      true,
+      true
+    ],
+    "val-normalize-name-9e8f1ddaab": [
+      false,
+      false,
+      false
+    ],
+    "val-normalize-name-af7c3eb6af": [
+      true,
+      true,
+      true
+    ],
+    "val-normalize-name-c8e7363539": [
+      true,
+      true,
+      true
+    ],
+    "val-paginate-0e8af1df35": [
+      true,
+      true,
+      true
+    ],
+    "val-paginate-2f5a39369a": [
+      false,
+      false,
+      false
+    ],
+    "val-paginate-5fb5a41903": [
+      true,
+      true,
+      true
+    ],
+    "val-paginate-cc75e65985": [
+      true,
+      true,
+      true
+    ],
+    "val-paginate-f342dc4d55": [
+      true,
+      true,
+      true
+    ],
+    "val-parse-ts-10e8fa469a": [
+      true,
+      true,
+      true
+    ],
+    "val-parse-ts-4d8fba89f8": [
+      true,
+      true,
+      true
+    ],
+    "val-parse-ts-72cdfc2e4b": [
+      true,
+      true,
+      true
+    ],
+    "val-parse-ts-8ddd7cdd5c": [
+      false,
+      false,
+      false
+    ],
+    "val-parse-ts-dec8951ad8": [
+      true,
+      true,
+      true
+    ],
+    "val-round-money-07efdb38e6": [
+      true,
+      true,
+      true
+    ],
+    "val-round-money-1df8f3af68": [
+      true,
+      true,
+      true
+    ],
+    "val-round-money-5f2bccfabe": [
+      true,
+      true,
+      true
+    ],
+    "val-round-money-8efec29567": [
+      true,
+      true,
+      true
+    ],
+    "val-round-money-a9c0827bec": [
+      false,
+      false,
+      false
+    ]
+  },
+  "split": "val",
+  "trials": [
+    {
+      "cache_hits": 0,
+      "config_hash": "964ede15b100d6215f1234a16d2165c93deacaf6119de153417ed8f2e63e973c",
+      "mock_calls": 40,
+      "mode": "mock",
+      "model": "qwen/qwen3-coder-30b-a3b-instruct",
+      "passed": 20,
+      "run_id": "stretch-val-0005c891308a4e7a8b68a85e4e361ae9",
+      "seed": 2311,
+      "total": 40,
+      "trace_sha256": "ea84b4e0ef44decb4dea873a681aac302870d1fd043681e3d3e06fea14963715",
+      "trial": 1
+    },
+    {
+      "cache_hits": 0,
+      "config_hash": "964ede15b100d6215f1234a16d2165c93deacaf6119de153417ed8f2e63e973c",
+      "mock_calls": 40,
+      "mode": "mock",
+      "model": "qwen/qwen3-coder-30b-a3b-instruct",
+      "passed": 20,
+      "run_id": "stretch-val-5ccc0c333e244ab681ce1eebd3051ecc",
+      "seed": 2311,
+      "total": 40,
+      "trace_sha256": "206980063239c15d51dbc4f0891181e9c292278a096ac8bf0a2a0c2ed1dd1683",
+      "trial": 2
+    },
+    {
+      "cache_hits": 0,
+      "config_hash": "964ede15b100d6215f1234a16d2165c93deacaf6119de153417ed8f2e63e973c",
+      "mock_calls": 40,
+      "mode": "mock",
+      "model": "qwen/qwen3-coder-30b-a3b-instruct",
+      "passed": 20,
+      "run_id": "stretch-val-6e416c654ea64f328e6d7cce6405d19b",
+      "seed": 2311,
+      "total": 40,
+      "trace_sha256": "f8e7c747e733b26064df51afc7e32406ce011fd6a96418154401f4f0daf6dffb",
+      "trial": 3
+    }
+  ]
+}
