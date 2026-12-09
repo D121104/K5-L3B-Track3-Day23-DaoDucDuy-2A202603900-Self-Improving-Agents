@@ -1,3 +1,4 @@
+import json
 from dataclasses import dataclass
 
 
@@ -23,7 +24,11 @@ def load_dev_trace(path: str) -> list[dict]:
 
     Xem docs/GUIDE.md § CP1, docs/CONTRACTS.md § Tác vụ và trace.
     """
-    raise NotImplementedError("TODO T1: load_dev_trace")
+    with open(path, encoding="utf-8") as trace:
+        rows = [json.loads(line) for line in trace if line.strip()]
+    if any(not isinstance(row, dict) or row.get("split") != "dev" for row in rows):
+        raise SplitError("Trace must contain only dev rows")
+    return rows
 
 
 def cluster_failures(rows: list[dict], min_size: int = 3) -> list[Cluster]:
@@ -38,4 +43,31 @@ def cluster_failures(rows: list[dict], min_size: int = 3) -> list[Cluster]:
 
     Xem docs/GUIDE.md § CP1, docs/CONTRACTS.md § Hàm học viên.
     """
-    raise NotImplementedError("TODO T1: cluster_failures")
+    if type(min_size) is not int or min_size < 1:
+        raise ValueError("min_size must be a positive integer")
+    if any(not isinstance(row, dict) or row.get("split") != "dev" for row in rows):
+        raise SplitError("Trace must contain only dev rows")
+
+    grouped = {}
+    for row in rows:
+        tags = row.get("failed_tags", [])
+        if row.get("passed") is not False or not tags:
+            continue
+        key = f"{row['family']}:{tags[0]}"
+        task_events = grouped.setdefault(key, {}).setdefault(row["task_id"], [])
+        for event in row.get("events", []):
+            if isinstance(event, dict) and event.get("type") == "test_result" and event not in task_events:
+                task_events.append(event)
+
+    clusters = []
+    for key, tasks in sorted(grouped.items()):
+        if len(tasks) < min_size:
+            continue
+        task_ids = sorted(tasks)
+        evidence = [
+            {"task_id": task_id, "split": "dev", "event": event}
+            for task_id in task_ids for event in tasks[task_id]
+        ]
+        if len(evidence) >= 2:
+            clusters.append(Cluster(key, task_ids, evidence))
+    return clusters
