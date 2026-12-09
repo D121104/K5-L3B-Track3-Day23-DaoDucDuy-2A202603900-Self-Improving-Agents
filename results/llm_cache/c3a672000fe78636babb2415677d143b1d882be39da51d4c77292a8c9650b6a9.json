@@ -1,0 +1,7 @@
+{
+  "cache_key": "c3a672000fe78636babb2415677d143b1d882be39da51d4c77292a8c9650b6a9",
+  "mode": "mock",
+  "model": "qwen/qwen3-coder-30b-a3b-instruct",
+  "provider": "mock",
+  "response": "{\"change_type\":\"edit_prompt\",\"content\":\"Repair the reported Python function. Preserve the function name and signature.\\nReturn exactly one fenced python block containing the complete replacement function.\\nPrefer a small repair which preserves the issue's contract and existing behavior.\\nRead the issue, source, and visible example carefully before writing the function.\\nReview boundary conditions, value types, and the result order when relevant.\\nPagination must return empty past the end. Convert timestamps with timezone to UTC.\\nUse Decimal and ROUND_HALF_UP for money. Normalize names with NFC and casefold.\\nKeep explicit None distinct from a missing key when combining settings.\\nCheck that the repair addresses the cause in the report and preserves its other stated expectations.\\nFor deduplication, scan items in encounter order, drop the configured sentinel, and retain the first equal item without requiring hashability. If reverse is requested, reverse the retained sequence after deduplicating; do not sort it.\\n\",\"hypothesis\":\"Cả ba tác vụ trong cụm qua visible nhưng trượt edge_order. Chỉ kiểm với số nguyên có thể bỏ sót cách xử lý phần tử kiểu list và thứ tự khi đảo kết quả.\",\"predicted_delta_pp\":7.5,\"predicted_token_change_pct\":4.0,\"target_cluster\":\"dedupe:edge_order\",\"target_file\":\"system_prompt.md\"}"
+}
